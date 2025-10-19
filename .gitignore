@@ -29,3 +29,8 @@ pnpm-debug.log*
 
 # Editor directories and files
 .idea
+
+# Crawler local database files
+crawler/db/*.sqlite3
+crawler/db/*.sqlite
+crawler/db/*.db
