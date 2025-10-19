@@ -1,0 +1,47 @@
+[
+  {
+    "id": "seed-1",
+    "title": "10-acre Rural Land with Creek Access",
+    "summary": "Scenic property with water access, perfect for a cabin or small homestead.",
+    "link": "https://example.com/listings/seed-1",
+    "category": "land",
+    "price": 85000,
+    "acreage": 10,
+    "location": "Madison County, NC",
+    "source": "example",
+    "listedAt": "2024-07-01T12:00:00.000Z",
+    "fetchedAt": "2024-07-02T12:00:00.000Z",
+    "createdAt": "2024-07-02T12:00:00.000Z",
+    "updatedAt": "2024-07-02T12:00:00.000Z"
+  },
+  {
+    "id": "seed-2",
+    "title": "2.5-acre Wooded Lot near Lake",
+    "summary": "Private wooded lot within walking distance of the lake and hiking trails.",
+    "link": "https://example.com/listings/seed-2",
+    "category": "lot",
+    "price": 29000,
+    "acreage": 2.5,
+    "location": "Smith County, TN",
+    "source": "example",
+    "listedAt": "2024-06-15T12:00:00.000Z",
+    "fetchedAt": "2024-06-16T12:00:00.000Z",
+    "createdAt": "2024-06-16T12:00:00.000Z",
+    "updatedAt": "2024-06-16T12:00:00.000Z"
+  },
+  {
+    "id": "seed-3",
+    "title": "40-acre Farm Land Ready for Cultivation",
+    "summary": "Flat tillable acres with road frontage and existing well.",
+    "link": "https://example.com/listings/seed-3",
+    "category": "farm",
+    "price": 220000,
+    "acreage": 40,
+    "location": "Jefferson County, MO",
+    "source": "example",
+    "listedAt": "2024-05-20T12:00:00.000Z",
+    "fetchedAt": "2024-05-21T12:00:00.000Z",
+    "createdAt": "2024-05-21T12:00:00.000Z",
+    "updatedAt": "2024-05-21T12:00:00.000Z"
+  }
+]
