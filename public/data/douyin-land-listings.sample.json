@@ -1,0 +1,44 @@
+[
+  {
+    "source": "douyin",
+    "sourceUrl": "https://www.douyin.com/video/1234567890",
+    "title": "50亩优质农用地出租，交通便利，水电齐全",
+    "description": "位于XX市XX镇，适合种植养殖，长租优惠。联系电话：13800138000",
+    "price": 300000,
+    "priceText": "30万/年",
+    "area": 50,
+    "areaUnit": "mu",
+    "publishTime": "2024-08-20T03:14:00.000Z",
+    "location": "XX省XX市XX镇",
+    "contact": "13800138000",
+    "capturedAt": "2024-08-21T12:00:00.000Z"
+  },
+  {
+    "source": "douyin",
+    "sourceUrl": "https://www.douyin.com/video/0987654321",
+    "title": "工业用地出售 20000㎡ 带证",
+    "description": "大路边，证件齐全，价格可谈。电话：13900139000",
+    "price": 12000000,
+    "priceText": "1200万",
+    "area": 20000,
+    "areaUnit": "sqm",
+    "publishTime": "2024-09-01T10:00:00.000Z",
+    "location": "XX省XX市开发区",
+    "contact": "13900139000",
+    "capturedAt": "2024-09-01T12:00:00.000Z"
+  },
+  {
+    "source": "douyin",
+    "sourceUrl": "https://www.douyin.com/video/1122334455",
+    "title": "10亩宅基地转让 诚心者私聊",
+    "description": "紧邻小学，配套完善，诚心出售，非诚勿扰。VX：land888 电话15000150001",
+    "price": null,
+    "priceText": "面议",
+    "area": 10,
+    "areaUnit": "mu",
+    "publishTime": "2024-07-15T08:30:00.000Z",
+    "location": "XX市XX区XX村",
+    "contact": "15000150001",
+    "capturedAt": "2024-07-16T12:00:00.000Z"
+  }
+]
